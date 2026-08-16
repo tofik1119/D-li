@@ -1,0 +1,14 @@
+@use "@/styles/helpers" as *;
+
+.button {
+  line-height: 1.45;
+  padding: rem(6) rem(16);
+  border: var(--border-1-gray20);
+  border-radius: var(--border-radius-max);
+  text-wrap: nowrap;
+  color: var(--color-gray-80);
+
+ &Active {
+   background-color: var(--colo);
+ }
+}

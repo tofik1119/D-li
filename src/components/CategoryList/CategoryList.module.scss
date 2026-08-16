@@ -1,0 +1,17 @@
+@use "@/styles/helpers" as *;
+
+.root {
+  display: flex;
+  gap: rem(16);
+  overflow-x: auto;
+  overflow-y: hidden;
+  width: calc(100% + #{rem(32)});
+  padding-inline-start: rem(16);
+  margin-inline-start: rem(-16);
+  padding-inline-end: rem(16);
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}

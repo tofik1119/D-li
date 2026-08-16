@@ -1,0 +1,13 @@
+@use "@/styles/helpers" as *;
+
+.root {
+  display: flex;
+  flex-direction: column;
+  gap: rem(16);
+}
+
+.restaurantsList {
+  display: flex;
+  flex-direction: column;
+  gap: rem(24);
+}

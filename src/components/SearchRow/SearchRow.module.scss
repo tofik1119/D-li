@@ -1,0 +1,7 @@
+@use "@/styles/helpers" as *;
+
+.searchRow {
+  display: flex;
+  gap: rem(8);
+  align-items: center;
+}

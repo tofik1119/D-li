@@ -1,0 +1,17 @@
+@use "@/styles/helpers" as *;
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: rem(24);
+  padding-block-end: rem(110);
+  scrollbar-width: none;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+.topContent {
+  display: flex;
+  flex-direction: column;
+  gap: rem(16);
+}

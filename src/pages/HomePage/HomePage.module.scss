@@ -1,0 +1,36 @@
+@use "@/styles/helpers" as *;
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: rem(24);
+  padding-block-end: rem(110);
+  scrollbar-width: none;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+.topContent {
+  display: flex;
+  flex-direction: column;
+  gap: rem(16);
+}
+
+.search {
+
+  &Bar {
+    flex: 1;
+    min-width: 0;
+    text-decoration: none;
+    width: 100%;
+    padding: rem(12) rem(16);
+    border-radius: var(--border-radius-large);
+    border: var(--border-1-gray30);
+  }
+
+    &Placeholder {
+      line-height: 1.45;
+      color: var(--color-gray-60);
+    }
+}
+

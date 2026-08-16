@@ -1,1 +1,20 @@
 @use 'helpers' as *;
+
+.container {
+  padding-inline: var(--container-pading-inline);
+  padding-block: var(--container-pading-block);
+}
+
+.text {
+  &--medium {
+    font-weight: 500;
+  }
+
+  &--secondary {
+    font-size: rem(14);
+  }
+
+  &--small {
+    font-size: rem(12);
+  }
+}

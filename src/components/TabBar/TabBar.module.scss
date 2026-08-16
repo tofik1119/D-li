@@ -1,0 +1,39 @@
+@use "@/styles/helpers" as *;
+
+.tabBar {
+  background-color: var(--color-gray-0);
+  display: flex;
+  justify-content: space-between;
+  padding: rem(6) rem(16);
+  position: fixed;
+  width: calc(100% - var(--container-pading-inline) * 2);
+  border: var(--border-1-gray20);
+  border-radius: var(--border-radius-max);
+  bottom: rem(24);
+
+  &Link {
+    display: flex;
+    flex-direction: column;
+    gap: rem(4);
+    align-items: center;
+    justify-content: space-between;
+    min-width: rem(67);
+    min-height: rem(45);
+  }
+
+  &Icon {
+    color: var(--color-gray-60);
+
+    &--active {
+      color: var(--color-info);
+    }
+  }
+
+  &Label {
+    color: var(--color-gray-60);
+
+    &--active {
+      color: var(--color-info);
+    }
+  }
+}

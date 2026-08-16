@@ -1,0 +1,19 @@
+@use "@/styles/helpers" as *;
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: rem(24);
+}
+
+.header {
+  margin-bottom: rem(8);
+  display: flex;
+  justify-content: space-between;
+}
+
+.filterGroup {
+  display: flex;
+  flex-direction: column;
+  gap: rem(24);
+}

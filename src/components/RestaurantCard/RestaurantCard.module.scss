@@ -1,0 +1,51 @@
+@use "@/styles/helpers" as *;
+
+.restaurant {
+
+  &Card {
+    display: flex;
+    flex-direction: column;
+    gap: rem(12);
+  }
+
+  &Image {
+
+    max-height: rem(140);
+
+    &Wrapper {
+      border-radius: var(--border-radius-medium);
+      display: flex;
+      justify-content: center;
+    }
+  }
+
+  &Info {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: rem(8);
+    padding-inline: rem(8);
+
+    &List {
+      display: flex;
+      gap: rem(12);
+    }
+
+    &Item {
+      display: flex;
+      flex-direction: row;
+      gap: rem(5);
+      align-items: center;
+    }
+
+    &Value {
+      color: var(--color-gray-60);
+      text-wrap: nowrap;
+    }
+  }
+
+  &FavouriteButton {
+    @include abs-y;
+    right: rem(8);
+  }
+}

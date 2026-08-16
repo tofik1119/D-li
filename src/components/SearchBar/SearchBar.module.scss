@@ -1,0 +1,17 @@
+@use "@/styles/helpers" as *;
+
+.search {
+  flex: 1;
+  min-width: 0;
+}
+
+.searchInput {
+  width: 100%;
+  padding: rem(12) rem(16);
+  border-radius: var(--border-radius-large);
+  border: var(--border-1-gray30);
+
+  &:hover {
+    border: var(--border-1-gray100);
+  }
+}

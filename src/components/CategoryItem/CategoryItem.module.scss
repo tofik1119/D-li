@@ -1,0 +1,26 @@
+@use "@/styles/helpers" as *;
+
+.root {
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: rem(4);
+}
+
+.imageWrapper {
+  position: relative;
+  width: rem(50);
+  height: rem(50);
+  border: var(--border-1-gray20);
+  border-radius: var(--border-radius-small);
+}
+
+.image {
+  @include abs-center;
+}
+
+.label {
+  text-wrap: nowrap;
+}

@@ -1,1 +1,41 @@
 @use 'helpers' as *;
+
+:root {
+  --font-family: "Inter", sans-serif;
+
+  --color-primary-100: #210BB6;
+  --color-primary-80: #2D5AFF;
+  --color-primary-60: #699BFF;
+  --color-primary-30: #DCE8FF;
+  --color-gray-100: #0A0A0B;
+  --color-gray-80: #28282F;
+  --color-gray-60: #696972;
+  --color-gray-30: #C6C6CA;
+  --color-gray-20: #DCDCDC;
+  --color-gray-10: #F6F6F7;
+  --color-gray-0: #FFFFFF;
+  --color-error: #C61010;
+  --color-info: #2152B2;
+  --color-warning: #F69800;
+  --color-success: #0EA614;
+
+  --border-1-gray20: 1px solid var(--color-gray-20);
+  --border-1-gray30: 1px solid var(--color-gray-30);
+  --border-1-gray100: 1px solid var(--color-gray-100);
+  --border-1-primary-60: 1px solid var(--color-primary-60);
+  --border-1-primary-80: 1px solid var(--color-primary-80);
+  --border-1-success: 1px solid var(--color-success);
+  --border-1-error: 1px solid var(--color-error);
+
+  --border-radius-small: #{rem(8)};
+  --border-radius-medium: #{rem(12)};
+  --border-radius-large: #{rem(24)};
+  --border-radius-max: #{rem(999)};
+  --border-radius-circle: 50%;
+
+  --container-pading-inline: #{rem(16)};
+  --container-pading-block: #{rem(24)};
+
+
+  --transition-duration: 0.2s;
+}
